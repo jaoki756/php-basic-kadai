@@ -22,14 +22,17 @@
 
         $count = 10;
         $total = 0;
+        $score = 0;
 
         for ($i = 1; $i <= $count; $i++) {
-            $total += ${'score' . $i};
+            $score = ${'score' . $i};
+            $total += $score;
+            echo 'score' . $i . '= ' . $score . '<br>';
         }
 
         $average = $total / $count;
 
-        echo '平均点：' . $total / $count;
+        echo '平均点：' . $average;
         echo '<br>';
         ?>
     </p>
