@@ -20,6 +20,20 @@ declare(strict_types=1);
         }
         ?>
     </p>
+
+    <p>
+        <?php
+        function greet_user(string $user_name): string {
+            if ($user_name === '') {
+                return 'こんにちは、ゲストさん！';
+            }
+            
+            return "こんにちは、{$user_name}さん！";
+        }
+        echo greet_user('aoki') . '<br>';
+        echo greet_user('aoki') . PHP_EOL;
+        ?>
+    </p>
     
 </body>
 </html>
