@@ -1,3 +1,8 @@
+<?php
+// PHPによる暗黙のデータ型変換を禁止して、引数や戻り値のデータ型を厳格にチェック
+declare(strict_types=1);
+?>
+
 <!DOCTYPE html>
 <html lang="ja">
 <head>
